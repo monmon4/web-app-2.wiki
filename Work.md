@@ -16,7 +16,7 @@ Started with the log in and sign up, then the page that contains the slides of t
 
 
 **Mona Hussiny**:  
-Made upload, its form and made the list of all pdf files page (with their html, controller, views, model and so on). Added upload at each page except the log in page. Added previous and next to the slide (individual). Made the use case and the use case description. Tried to add search by index but failed.  
+Made upload, its form and made the list of all pdf files page (with their html, controller, views, model and so on). Added upload at each page except the log in page. Added previous and next to the slide (individual). Made the use case, the use case description and wiki of our repository . Tried to add search by index but failed.  
 
 
 **Tulip Hany**:  
