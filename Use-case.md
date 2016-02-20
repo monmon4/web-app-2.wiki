@@ -1,10 +1,10 @@
 # Use case
 
-### Use case diagram 
+### Use case diagram: 
 ![](https://scontent-cai1-1.xx.fbcdn.net/hphotos-xfl1/v/t34.0-12/12736346_10201301189609765_1464741522_n.jpg?oh=51fa0c9f7df93c140c43081c76dab62a&oe=56CB8B1E)
 
 
-### Use case description
+### Use case description:
 
 * **Sign up**. (includes login)  
 
