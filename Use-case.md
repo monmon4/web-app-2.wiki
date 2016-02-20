@@ -63,8 +63,8 @@ And then automatically go back to profile page.
 	
   1. Member can post a comment by filling comment field and then click add new comment.
   2. Member clicks on show next to the specified slide. 
-  3. Include show and comment.
-  4. Also member can upload a file by clicking on upload button and will automatically go to new upload page.  
+  3. Also member can upload a file by clicking on upload button and will automatically go to new upload page. 
+  4. Include show and comment.
 
    Post conditions: None.  
 	.
@@ -88,6 +88,7 @@ And then automatically go back to profile page.
   3. Member can go to next slide by clicking on Next and automatically go to the next slide.
   4. Member can go to previous slide by clicking on Previous and automatically go to the next slide.
   5. Also member can upload a file by clicking on upload button and will automatically go to new upload page.  
+  6. Include show and comment.  
 
    Post conditions: None.  
 	.
