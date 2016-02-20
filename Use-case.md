@@ -88,7 +88,7 @@ And then automatically go back to profile page.
   3. Member can go to next slide by clicking on Next and automatically go to the next slide.
   4. Member can go to previous slide by clicking on Previous and automatically go to the next slide.
   5. Also member can upload a file by clicking on upload button and will automatically go to new upload page.  
-  6. Include show and comment.  
+  6. Include like, comment, next and previous.  
 
    Post conditions: None.  
 	.
