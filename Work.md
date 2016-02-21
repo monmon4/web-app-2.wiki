@@ -20,7 +20,7 @@ Made upload, its form and the list of all pdf files page (with their html, contr
 
 
 **Tulip Hany**:  
- so far nothing in css.  
+Did all css and made some changes in some html but so far didn't push any in repo.  
 
 
 **Amira Nidal**:  
