@@ -12,7 +12,7 @@
 ### Who did what!  
 
 **Mona Ahmed**:  
-Started with the log in and sign up, then the page that contains the slides of the pdf file and the show of each slide (with their html, controller, views, models and so on). Added likes to the show of a slide (individual image) and paging to the page of all slides and pdf files (if the number of slides or pdf files exceeds 10 it will divide them into pages so that one page contains 10 elements). Made the class diagram.  
+Started with the log in and sign up, then the page that contains the slides of the pdf file and the show of each slide (with their html, controller, views, models and so on). Added likes to the show of a slide (individual image) and paging to the page of all slides and pdf files (if the number of slides or pdf files exceeds 10 it will divide them into pages so that one page contains 10 elements). Made the class diagram. Deploy to Heruko.  
 
 
 **Mona Hussiny**:  
