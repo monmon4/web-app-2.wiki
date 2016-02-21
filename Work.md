@@ -24,4 +24,4 @@ Did all css and made some changes in some html but so far didn't push any in rep
 
 
 **Amira Nidal**:  
-Added comment to the slide (individual) (with its html in the show, controller, views, model and so on). Tried to add comment to the file itself but failed. Tried to add like to the slide (individual) but failed.
+Added comment to the slide (individual) (with its html in the show, controller, views, model and so on). Tried to add comment to the file itself but failed but now its done with help. Tried to add like to the slide (individual) but failed.
